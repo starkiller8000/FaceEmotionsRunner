@@ -8,7 +8,7 @@ Version 1.01 - Basic runner operations:
   - Win/lose operation => Health Manager, Timer Manager, Game Manager
   - Main menu/Option panel/Level types panel/Win+Lose panel
   - Some access modifiers should be changed for security reasons.
-  - Background camera no working (Solution found, fix in 1.02).
+  - Background camera not working (Solution found, fix in 1.02).
   - No Pause menu yet.
   - Needs optimization
   - No in-game sound yet
