@@ -12,3 +12,4 @@ Version 1.01 - Basic runner operations:
   - No Pause menu yet.
   - Needs optimization
   - No in-game sound yet
+  - Todo: Victory panel's animation
