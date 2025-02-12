@@ -1,0 +1,254 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.UnityTechnologies.Mobile3DTemplate"
+4    android:installLocation="preferExternal"
+5    android:versionCode="1"
+6    android:versionName="1.0.2" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="23"
+10        android:targetSdkVersion="35" />
+11
+12    <supports-screens
+12-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:3-163
+13        android:anyDensity="true"
+13-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:135-160
+14        android:largeScreens="true"
+14-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:78-105
+15        android:normalScreens="true"
+15-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:49-77
+16        android:smallScreens="true"
+16-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:21-48
+17        android:xlargeScreens="true" />
+17-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:4:106-134
+18
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:5-67
+19-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:8:22-64
+20    <uses-permission android:name="android.permission.CAMERA" />
+20-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:5-65
+20-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:9:22-62
+21
+22    <uses-feature android:glEsVersion="0x00030000" />
+22-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:5-54
+22-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:19-51
+23    <uses-feature
+23-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:5-14:36
+24        android:name="android.hardware.vulkan.version"
+24-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:13:9-55
+25        android:required="false" />
+25-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:9-33
+26    <uses-feature
+26-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:5-17:36
+27        android:name="android.hardware.camera"
+27-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:9-47
+28        android:required="false" />
+28-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:17:9-33
+29    <uses-feature
+29-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:18:5-20:36
+30        android:name="android.hardware.camera.autofocus"
+30-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:19:9-57
+31        android:required="false" />
+31-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:20:9-33
+32    <uses-feature
+32-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:21:5-23:36
+33        android:name="android.hardware.camera.front"
+33-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:22:9-53
+34        android:required="false" />
+34-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:23:9-33
+35    <uses-feature
+35-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:24:5-26:36
+36        android:name="android.hardware.touchscreen"
+36-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:25:9-52
+37        android:required="false" />
+37-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:26:9-33
+38    <uses-feature
+38-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:27:5-29:36
+39        android:name="android.hardware.touchscreen.multitouch"
+39-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:28:9-63
+40        android:required="false" />
+40-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:29:9-33
+41    <uses-feature
+41-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:30:5-32:36
+42        android:name="android.hardware.touchscreen.multitouch.distinct"
+42-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:31:9-72
+43        android:required="false" />
+43-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:32:9-33
+44
+45    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+45-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:5-77
+45-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:7:22-74
+46
+47    <permission
+47-->[androidx.core:core:1.9.0] /Users/dungnt/.gradle/caches/transforms-3/c919e84cf21a5073ea88f45ff1a29b85/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+48        android:name="com.UnityTechnologies.Mobile3DTemplate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+48-->[androidx.core:core:1.9.0] /Users/dungnt/.gradle/caches/transforms-3/c919e84cf21a5073ea88f45ff1a29b85/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+49        android:protectionLevel="signature" />
+49-->[androidx.core:core:1.9.0] /Users/dungnt/.gradle/caches/transforms-3/c919e84cf21a5073ea88f45ff1a29b85/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+50
+51    <uses-permission android:name="com.UnityTechnologies.Mobile3DTemplate.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+51-->[androidx.core:core:1.9.0] /Users/dungnt/.gradle/caches/transforms-3/c919e84cf21a5073ea88f45ff1a29b85/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+51-->[androidx.core:core:1.9.0] /Users/dungnt/.gradle/caches/transforms-3/c919e84cf21a5073ea88f45ff1a29b85/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+52
+53    <application
+53-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:3-83
+54        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+54-->[androidx.core:core:1.9.0] /Users/dungnt/.gradle/caches/transforms-3/c919e84cf21a5073ea88f45ff1a29b85/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+55        android:debuggable="true"
+56        android:enableOnBackInvokedCallback="false"
+56-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:35:9-52
+57        android:extractNativeLibs="true"
+58        android:icon="@mipmap/app_icon"
+58-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:16-47
+59        android:label="@string/app_name" >
+59-->/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/launcher/src/main/AndroidManifest.xml:3:48-80
+60        <meta-data
+60-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:37:9-39:33
+61            android:name="unity.splash-mode"
+61-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:38:13-45
+62            android:value="0" />
+62-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:39:13-30
+63        <meta-data
+63-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:40:9-42:36
+64            android:name="unity.splash-enable"
+64-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:41:13-47
+65            android:value="True" />
+65-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:42:13-33
+66        <meta-data
+66-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:43:9-45:36
+67            android:name="unity.launch-fullscreen"
+67-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:44:13-51
+68            android:value="True" />
+68-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:45:13-33
+69        <meta-data
+69-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:46:9-48:36
+70            android:name="unity.render-outside-safearea"
+70-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:47:13-57
+71            android:value="True" />
+71-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:48:13-33
+72        <meta-data
+72-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:49:9-51:50
+73            android:name="notch.config"
+73-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:50:13-40
+74            android:value="portrait|landscape" />
+74-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:51:13-47
+75        <meta-data
+75-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:52:9-54:36
+76            android:name="unity.auto-report-fully-drawn"
+76-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:53:13-57
+77            android:value="true" />
+77-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:54:13-33
+78        <meta-data
+78-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:55:9-57:36
+79            android:name="unity.auto-set-game-state"
+79-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:56:13-53
+80            android:value="true" />
+80-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:57:13-33
+81        <meta-data
+81-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:58:9-60:36
+82            android:name="unity.strip-engine-code"
+82-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:59:13-51
+83            android:value="true" />
+83-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:60:13-33
+84
+85        <activity
+85-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:62:9-93:20
+86            android:name="com.unity3d.player.UnityPlayerGameActivity"
+86-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:63:13-70
+87            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+87-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:64:13-194
+88            android:enabled="true"
+88-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:65:13-35
+89            android:exported="true"
+89-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:66:13-36
+90            android:hardwareAccelerated="false"
+90-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:67:13-48
+91            android:launchMode="singleTask"
+91-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:68:13-44
+92            android:resizeableActivity="true"
+92-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:69:13-46
+93            android:screenOrientation="portrait"
+93-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:70:13-49
+94            android:theme="@style/BaseUnityGameActivityTheme" >
+94-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:71:13-62
+95            <intent-filter>
+95-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:72:13-76:29
+96                <category android:name="android.intent.category.LAUNCHER" />
+96-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:73:17-77
+96-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:73:27-74
+97
+98                <action android:name="android.intent.action.MAIN" />
+98-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:75:17-69
+98-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:75:25-66
+99            </intent-filter>
+100
+101            <meta-data
+101-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:78:13-80:40
+102                android:name="unityplayer.UnityActivity"
+102-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:79:17-57
+103                android:value="true" />
+103-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:80:17-37
+104            <meta-data
+104-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:81:13-83:40
+105                android:name="android.app.lib_name"
+105-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:82:17-52
+106                android:value="game" />
+106-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:83:17-37
+107            <meta-data
+107-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:84:13-86:71
+108                android:name="WindowManagerPreference:FreeformWindowSize"
+108-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:85:17-74
+109                android:value="@string/FreeformWindowSize_maximize" />
+109-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:86:17-68
+110            <meta-data
+110-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:87:13-89:78
+111                android:name="WindowManagerPreference:FreeformWindowOrientation"
+111-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:88:17-81
+112                android:value="@string/FreeformWindowOrientation_portrait" />
+112-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:89:17-75
+113            <meta-data
+113-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:90:13-92:40
+114                android:name="notch_support"
+114-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:91:17-45
+115                android:value="true" />
+115-->[:unityLibrary] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:92:17-37
+116        </activity>
+117
+118        <receiver
+118-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:10:9-12:40
+119            android:name="com.unity.androidnotifications.UnityNotificationManager"
+119-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:11:13-83
+120            android:exported="false" />
+120-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:12:13-37
+121
+122        <meta-data
+122-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:14:9-16:33
+123            android:name="com.unity.androidnotifications.exact_scheduling"
+123-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:15:13-75
+124            android:value="0" />
+124-->[:unityLibrary:mobilenotifications.androidlib] /Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/mobilenotifications.androidlib/build/intermediates/merged_manifest/debug/processDebugManifest/AndroidManifest.xml:16:13-30
+125
+126        <provider
+126-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+127            android:name="androidx.startup.InitializationProvider"
+127-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+128            android:authorities="com.UnityTechnologies.Mobile3DTemplate.androidx-startup"
+128-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+129            android:exported="false" >
+129-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+130            <meta-data
+130-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+131                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+131-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+132                android:value="androidx.startup" />
+132-->[androidx.emoji2:emoji2:1.2.0] /Users/dungnt/.gradle/caches/transforms-3/e60bf0ab8a1217670124be7e52d524ab/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+133            <meta-data
+133-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/dungnt/.gradle/caches/transforms-3/ca632e50827689b4d45330738d8735e2/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+134                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+134-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/dungnt/.gradle/caches/transforms-3/ca632e50827689b4d45330738d8735e2/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+135                android:value="androidx.startup" />
+135-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/dungnt/.gradle/caches/transforms-3/ca632e50827689b4d45330738d8735e2/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+136        </provider>
+137    </application>
+138
+139</manifest>
