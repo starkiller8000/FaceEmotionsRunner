@@ -7974,7 +7974,7 @@ struct AdaptiveVariableRefreshRate_tAEC009151419AD9BF86B44283692F0C4CD9794A4  : 
 struct BackgroundCamera_tCCE35970AC62180A62AB6386443D3A2DE3A40231  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
 	WebCamTexture_t2021D179149C925AA6D73E6F1898C8D46521C749* ___webcamTexture;
-	Renderer_t320575F223BCB177A982E5DDB5DB19FAA89E7FBF* ___quadRenderer;
+	GameObject_t76FEDD663AB33C991A9C9A23129337651094216F* ___panel;
 };
 struct BackgroundScroll_t30832F5BE9382EFC7F2813D8B84C663062C119CE  : public MonoBehaviour_t532A11E69716D348D8AA7F854AFCBFCB8AD17F71
 {
@@ -9781,7 +9781,7 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable9352[9] =
 	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,0,0,0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable9354[2] = 
 {
-	static_cast<int32_t>(offsetof(BackgroundCamera_tCCE35970AC62180A62AB6386443D3A2DE3A40231, ___webcamTexture)),static_cast<int32_t>(offsetof(BackgroundCamera_tCCE35970AC62180A62AB6386443D3A2DE3A40231, ___quadRenderer)),};
+	static_cast<int32_t>(offsetof(BackgroundCamera_tCCE35970AC62180A62AB6386443D3A2DE3A40231, ___webcamTexture)),static_cast<int32_t>(offsetof(BackgroundCamera_tCCE35970AC62180A62AB6386443D3A2DE3A40231, ___panel)),};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable9355[3] = 
 {
 	static_cast<int32_t>(offsetof(BackgroundScroll_t30832F5BE9382EFC7F2813D8B84C663062C119CE, ___speed)),static_cast<int32_t>(offsetof(BackgroundScroll_t30832F5BE9382EFC7F2813D8B84C663062C119CE, ___wallSpawner)),static_cast<int32_t>(offsetof(BackgroundScroll_t30832F5BE9382EFC7F2813D8B84C663062C119CE, ___isScrolling)),};
@@ -11162,15 +11162,15 @@ IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10034[2] =
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10036[3] = 
 {
 	static_cast<int32_t>(offsetof(ASN1_t33549D58797C9C33AA83F13AD184EAA00C584A6F, ___m_nTag)),static_cast<int32_t>(offsetof(ASN1_t33549D58797C9C33AA83F13AD184EAA00C584A6F, ___m_aValue)),static_cast<int32_t>(offsetof(ASN1_t33549D58797C9C33AA83F13AD184EAA00C584A6F, ___elist)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10047[4] = 
-{
-	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10055[5] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10045[5] = 
 {
 	static_cast<int32_t>(offsetof(MonoScriptData_t82B1EDB2E75C6D415B8D03B486672468ACF9471A, ___FilePathsData)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_t82B1EDB2E75C6D415B8D03B486672468ACF9471A, ___TypesData)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_t82B1EDB2E75C6D415B8D03B486672468ACF9471A, ___TotalTypes)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_t82B1EDB2E75C6D415B8D03B486672468ACF9471A, ___TotalFiles)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_t82B1EDB2E75C6D415B8D03B486672468ACF9471A, ___IsEditorOnly)) + static_cast<int32_t>(sizeof(RuntimeObject)),};
-IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10060[2] = 
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10050[2] = 
 {
 	static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_tA040082ACE377F10A31FF80DC6C1864B1CB3AF82_StaticFields, ___0A02D26BFBA6DFF59C1E3BC5E6B5832B263438655010A0A49BE8D61B88D5E5B8)),static_cast<int32_t>(offsetof(U3CPrivateImplementationDetailsU3E_tA040082ACE377F10A31FF80DC6C1864B1CB3AF82_StaticFields, ___93AEDE30BADF12DD0FBA426DFAD6DBE481A5B35449DA3BEE9972A7A83B80386D)),};
+IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10054[4] = 
+{
+	static_cast<int32_t>(sizeof(RuntimeObject)),0,0,0,};
 IL2CPP_EXTERN_C const int32_t g_FieldOffsetTable10062[5] = 
 {
 	static_cast<int32_t>(offsetof(MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400, ___FilePathsData)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400, ___TypesData)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400, ___TotalTypes)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400, ___TotalFiles)) + static_cast<int32_t>(sizeof(RuntimeObject)),static_cast<int32_t>(offsetof(MonoScriptData_tE8CE27F1B50A55060EDAD9796B65329E68490400, ___IsEditorOnly)) + static_cast<int32_t>(sizeof(RuntimeObject)),};

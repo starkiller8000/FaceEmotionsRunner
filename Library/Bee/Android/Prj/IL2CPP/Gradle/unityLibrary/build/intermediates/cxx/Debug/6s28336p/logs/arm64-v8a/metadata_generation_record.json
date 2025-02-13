@@ -1,0 +1,184 @@
+[
+  {
+    "level_": 0,
+    "message_": "Start JSON generation. Platform version: 23 min SDK version: arm64-v8a",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "rebuilding JSON /Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a/android_gradle_build.json due to:",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "- no fingerprint file, will remove stale configuration folder",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/OpenJDK/bin/java \\\n  --class-path \\\n  /Users/dungnt/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.0.0/f2702b5ca13df54e3ca92f29d6b403fb6285d8df/cli-2.0.0-all.jar \\\n  com.google.prefab.cli.AppKt \\\n  --build-system \\\n  cmake \\\n  --platform \\\n  android \\\n  --abi \\\n  arm64-v8a \\\n  --os-version \\\n  23 \\\n  --stl \\\n  c++_shared \\\n  --ndk-version \\\n  23 \\\n  --output \\\n  /var/folders/30/c0gl4zv91k537xn5jg87slzw0000gq/T/agp-prefab-staging7667444636150985248/staged-cli-output \\\n  /Users/dungnt/.gradle/caches/transforms-3/4533d298259fc52a43021fce53f5e4a9/transformed/jetified-games-activity-3.0.5/prefab \\\n  /Users/dungnt/.gradle/caches/transforms-3/268849a49ea9eb2bba6f4e0ac95bfd63/transformed/jetified-games-frame-pacing-1.10.0/prefab\n",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "Received process result: 0",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "removing stale contents from \u0027/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a\u0027",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "created folder \u0027/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a\u0027",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "executing cmake /Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/SDK/cmake/3.22.1/bin/cmake \\\n  -H/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d23 \\\n  -DANDROID_PLATFORM\u003dandroid-23 \\\n  -DANDROID_ABI\u003darm64-v8a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darm64-v8a \\\n  -DANDROID_NDK\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/NDK \\\n  -DCMAKE_ANDROID_NDK\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/NDK \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/NDK/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/SDK/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/6s28336p/obj/arm64-v8a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/6s28336p/obj/arm64-v8a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -DCMAKE_FIND_ROOT_PATH\u003d/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/prefab/arm64-v8a/prefab \\\n  -B/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a \\\n  -GNinja \\\n  -DANDROID_STL\u003dc++_shared\n",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/SDK/cmake/3.22.1/bin/cmake \\\n  -H/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp \\\n  -DCMAKE_SYSTEM_NAME\u003dAndroid \\\n  -DCMAKE_EXPORT_COMPILE_COMMANDS\u003dON \\\n  -DCMAKE_SYSTEM_VERSION\u003d23 \\\n  -DANDROID_PLATFORM\u003dandroid-23 \\\n  -DANDROID_ABI\u003darm64-v8a \\\n  -DCMAKE_ANDROID_ARCH_ABI\u003darm64-v8a \\\n  -DANDROID_NDK\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/NDK \\\n  -DCMAKE_ANDROID_NDK\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/NDK \\\n  -DCMAKE_TOOLCHAIN_FILE\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/NDK/build/cmake/android.toolchain.cmake \\\n  -DCMAKE_MAKE_PROGRAM\u003d/Applications/Unity/Hub/Editor/6000.0.36f1/PlaybackEngines/AndroidPlayer/SDK/cmake/3.22.1/bin/ninja \\\n  -DCMAKE_LIBRARY_OUTPUT_DIRECTORY\u003d/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/6s28336p/obj/arm64-v8a \\\n  -DCMAKE_RUNTIME_OUTPUT_DIRECTORY\u003d/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/6s28336p/obj/arm64-v8a \\\n  -DCMAKE_BUILD_TYPE\u003dDebug \\\n  -DCMAKE_FIND_ROOT_PATH\u003d/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/prefab/arm64-v8a/prefab \\\n  -B/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a \\\n  -GNinja \\\n  -DANDROID_STL\u003dc++_shared\n",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "Received process result: 0",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "Exiting generation of /Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a/compile_commands.json.bin normally",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "done executing cmake",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "hard linked /Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/Debug/6s28336p/arm64-v8a/compile_commands.json to /Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/.utmp/tools/debug/arm64-v8a/compile_commands.json",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  },
+  {
+    "level_": 0,
+    "message_": "JSON generation completed without problems",
+    "file_": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/src/main/cpp/CMakeLists.txt",
+    "tag_": "debug|arm64-v8a",
+    "diagnosticCode_": 0,
+    "memoizedIsInitialized": 1,
+    "unknownFields": {
+      "fields": {}
+    },
+    "memoizedSize": -1,
+    "memoizedHashCode": 0
+  }
+]

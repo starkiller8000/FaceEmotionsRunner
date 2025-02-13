@@ -1,18 +1,18 @@
 {
   "context": {
-    "projectPath": "/Users/dungnt/Downloads/Emotion_Runner/Packages",
+    "projectPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Packages",
     "unityVersion": "6000.0.36f1"
   },
   "inputs": [
-    "/Users/dungnt/Downloads/Emotion_Runner/Packages/manifest.json",
-    "/Users/dungnt/Downloads/Emotion_Runner/Packages/packages-lock.json",
+    "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Packages/manifest.json",
+    "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Packages/packages-lock.json",
     "/Applications/Unity/Hub/Editor/6000.0.36f1/Unity.app/Contents/Resources/PackageManager/BuiltInPackages/BuiltInPackagesCombined.sha1"
   ],
   "outputs": {
     "com.unity.adaptiveperformance.samsung.android@5.0.0": {
       "name": "com.unity.adaptiveperformance.samsung.android",
       "displayName": "Adaptive Performance Samsung Android",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.adaptiveperformance.samsung.android@370daaaca2a6",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.adaptiveperformance.samsung.android@370daaaca2a6",
       "fingerprint": "370daaaca2a628baac302f471e34ab1055a77308",
       "editorCompatibility": "2021.2.0a18",
       "version": "5.0.0",
@@ -22,7 +22,7 @@
     "com.unity.collab-proxy@2.6.0": {
       "name": "com.unity.collab-proxy",
       "displayName": "Version Control",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.collab-proxy@001b54a8988a",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.collab-proxy@001b54a8988a",
       "fingerprint": "001b54a8988a14785c8e209d6c788bb15f9e58cf",
       "editorCompatibility": "2021.3.0f1",
       "version": "2.6.0",
@@ -32,7 +32,7 @@
     "com.unity.feature.mobile@1.0.0": {
       "name": "com.unity.feature.mobile",
       "displayName": "Mobile",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.feature.mobile@00f8a2b6a6fb",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.feature.mobile@00f8a2b6a6fb",
       "fingerprint": "00f8a2b6a6fb9c01b3e6d2ada669d3dc43945443",
       "version": "1.0.0",
       "source": "builtin",
@@ -41,7 +41,7 @@
     "com.unity.ide.rider@3.0.31": {
       "name": "com.unity.ide.rider",
       "displayName": "JetBrains Rider Editor",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.ide.rider@7921be93db40",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.ide.rider@7921be93db40",
       "fingerprint": "7921be93db40ec070fcb01ed82d1c3df1bbdddcd",
       "editorCompatibility": "2019.2.6f1",
       "version": "3.0.31",
@@ -51,7 +51,7 @@
     "com.unity.ide.visualstudio@2.0.22": {
       "name": "com.unity.ide.visualstudio",
       "displayName": "Visual Studio Editor",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.ide.visualstudio@8140e851d83e",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.ide.visualstudio@8140e851d83e",
       "fingerprint": "8140e851d83e922ca2021b04a89519de94ebe38c",
       "editorCompatibility": "2019.4.25f1",
       "version": "2.0.22",
@@ -61,7 +61,7 @@
     "com.unity.inputsystem@1.12.0": {
       "name": "com.unity.inputsystem",
       "displayName": "Input System",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.inputsystem@920b46832575",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.inputsystem@920b46832575",
       "fingerprint": "920b46832575a5beecb201e0a4570b4984b7ec34",
       "editorCompatibility": "2019.4.0a1",
       "version": "1.12.0",
@@ -71,7 +71,7 @@
     "com.unity.multiplayer.center@1.0.0": {
       "name": "com.unity.multiplayer.center",
       "displayName": "Multiplayer Center",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.multiplayer.center@f502d8ac613f",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.multiplayer.center@f502d8ac613f",
       "fingerprint": "f502d8ac613fa076192423e73892fbd89eb4049b",
       "editorCompatibility": "6000.0.0a1",
       "version": "1.0.0",
@@ -81,7 +81,7 @@
     "com.unity.probuilder@6.0.4": {
       "name": "com.unity.probuilder",
       "displayName": "ProBuilder",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.probuilder@a2827f523e21",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.probuilder@a2827f523e21",
       "fingerprint": "a2827f523e21ea251861dac290125410ba4e560b",
       "editorCompatibility": "6000.0.0a1",
       "version": "6.0.4",
@@ -91,7 +91,7 @@
     "com.unity.render-pipelines.universal@17.0.3": {
       "name": "com.unity.render-pipelines.universal",
       "displayName": "Universal RP",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.render-pipelines.universal@a394fe607f89",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.render-pipelines.universal@a394fe607f89",
       "fingerprint": "a394fe607f89a478c3cc785b9888af03efac7c84",
       "editorCompatibility": "6000.0.0a1",
       "version": "17.0.3",
@@ -101,7 +101,7 @@
     "com.unity.timeline@1.8.7": {
       "name": "com.unity.timeline",
       "displayName": "Timeline",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.timeline@c58b4ee65782",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.timeline@c58b4ee65782",
       "fingerprint": "c58b4ee65782ad38338e29f7ee67787cb6998f04",
       "editorCompatibility": "2019.3.0a1",
       "version": "1.8.7",
@@ -111,7 +111,7 @@
     "com.unity.ugui@2.0.0": {
       "name": "com.unity.ugui",
       "displayName": "Unity UI",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.ugui@24b10291b18f",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.ugui@24b10291b18f",
       "fingerprint": "24b10291b18f65e937b22d041c48712033f29449",
       "editorCompatibility": "2019.2.0a1",
       "version": "2.0.0",
@@ -121,7 +121,7 @@
     "com.unity.visualscripting@1.9.5": {
       "name": "com.unity.visualscripting",
       "displayName": "Visual Scripting",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.visualscripting@1b53f46e931b",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.visualscripting@1b53f46e931b",
       "fingerprint": "1b53f46e931bea668e53f1feb0ac9138170c9455",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.9.5",
@@ -403,7 +403,7 @@
     "com.unity.render-pipelines.core@17.0.3": {
       "name": "com.unity.render-pipelines.core",
       "displayName": "Core RP Library",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.render-pipelines.core@7bffd5bb179a",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.render-pipelines.core@7bffd5bb179a",
       "fingerprint": "7bffd5bb179ae35670a1bea73d5805f4510e7add",
       "editorCompatibility": "6000.0.0a1",
       "version": "17.0.3",
@@ -413,7 +413,7 @@
     "com.unity.shadergraph@17.0.3": {
       "name": "com.unity.shadergraph",
       "displayName": "Shader Graph",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.shadergraph@911117698220",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.shadergraph@911117698220",
       "fingerprint": "9111176982208cf007caa931c3cf2716ceec4632",
       "editorCompatibility": "6000.0.0a1",
       "version": "17.0.3",
@@ -423,7 +423,7 @@
     "com.unity.render-pipelines.universal-config@17.0.3": {
       "name": "com.unity.render-pipelines.universal-config",
       "displayName": "Universal RP Config",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.render-pipelines.universal-config@fa63c96d3e1a",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.render-pipelines.universal-config@fa63c96d3e1a",
       "fingerprint": "fa63c96d3e1af317d84d171cd6c0e0658ab159df",
       "editorCompatibility": "6000.0.0a1",
       "version": "17.0.3",
@@ -433,7 +433,7 @@
     "com.unity.settings-manager@2.0.1": {
       "name": "com.unity.settings-manager",
       "displayName": "Settings Manager",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.settings-manager@56a930affa1e",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.settings-manager@56a930affa1e",
       "fingerprint": "56a930affa1e4462d3595b5c19a1c2a4bf2015d2",
       "editorCompatibility": "2018.4.0a1",
       "version": "2.0.1",
@@ -443,7 +443,7 @@
     "com.unity.test-framework@1.4.5": {
       "name": "com.unity.test-framework",
       "displayName": "Test Framework",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.test-framework@0a21eb82d95c",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.test-framework@0a21eb82d95c",
       "fingerprint": "0a21eb82d95cd331643a1e0ce4e8e9a5f18954c8",
       "editorCompatibility": "2019.4.0a10",
       "version": "1.4.5",
@@ -453,7 +453,7 @@
     "com.unity.ext.nunit@2.0.5": {
       "name": "com.unity.ext.nunit",
       "displayName": "Custom NUnit",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.ext.nunit@60ef35ffd3cd",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.ext.nunit@60ef35ffd3cd",
       "fingerprint": "60ef35ffd3cd5e2f5c8887a4a4ca6148854cd092",
       "editorCompatibility": "2019.4.0a1",
       "version": "2.0.5",
@@ -463,7 +463,7 @@
     "com.unity.mobile.android-logcat@1.4.4": {
       "name": "com.unity.mobile.android-logcat",
       "displayName": "Android Logcat",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.mobile.android-logcat@e05958e55753",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.mobile.android-logcat@e05958e55753",
       "fingerprint": "e05958e55753a6a338e14e6b165f862d1e8ce735",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.4.4",
@@ -473,7 +473,7 @@
     "com.unity.adaptiveperformance@5.1.0": {
       "name": "com.unity.adaptiveperformance",
       "displayName": "Adaptive Performance",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.adaptiveperformance@10bb26e77a39",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.adaptiveperformance@10bb26e77a39",
       "fingerprint": "10bb26e77a3995cccf0952c8c9500e1283872bba",
       "editorCompatibility": "2021.2.0a18",
       "version": "5.1.0",
@@ -483,7 +483,7 @@
     "com.unity.mobile.notifications@2.4.0": {
       "name": "com.unity.mobile.notifications",
       "displayName": "Mobile Notifications",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.mobile.notifications@439e41e635a0",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.mobile.notifications@439e41e635a0",
       "fingerprint": "439e41e635a02bbc55bb3fde900603583a591836",
       "editorCompatibility": "2021.3.0a1",
       "version": "2.4.0",
@@ -493,7 +493,7 @@
     "com.unity.searcher@4.9.2": {
       "name": "com.unity.searcher",
       "displayName": "Searcher",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.searcher@90d011a70418",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.searcher@90d011a70418",
       "fingerprint": "90d011a70418fd5b0f4b8e86df39444d2af228dd",
       "editorCompatibility": "2019.1.0a1",
       "version": "4.9.2",
@@ -503,7 +503,7 @@
     "com.unity.burst@1.8.18": {
       "name": "com.unity.burst",
       "displayName": "Burst",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.burst@616862665d8c",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.burst@616862665d8c",
       "fingerprint": "616862665d8c8ffe643d505aebb5de2ee73b0ab0",
       "editorCompatibility": "2020.3.0a1",
       "version": "1.8.18",
@@ -513,7 +513,7 @@
     "com.unity.mathematics@1.3.2": {
       "name": "com.unity.mathematics",
       "displayName": "Mathematics",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.mathematics@8017b507cc74",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.mathematics@8017b507cc74",
       "fingerprint": "8017b507cc74bf0a1dd14b18aa860569f807314d",
       "editorCompatibility": "2021.3.0a1",
       "version": "1.3.2",
@@ -523,7 +523,7 @@
     "com.unity.collections@2.5.1": {
       "name": "com.unity.collections",
       "displayName": "Collections",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.collections@56bff8827a7e",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.collections@56bff8827a7e",
       "fingerprint": "56bff8827a7ef6d44fcee4f36e558a74da89c1a0",
       "editorCompatibility": "2022.3.11f1",
       "version": "2.5.1",
@@ -533,7 +533,7 @@
     "com.unity.rendering.light-transport@1.0.1": {
       "name": "com.unity.rendering.light-transport",
       "displayName": "Unity Light Transport Library",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.rendering.light-transport@307bc27a498f",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.rendering.light-transport@307bc27a498f",
       "fingerprint": "307bc27a498fc9cd409bbd426c85d8dc7f140bc1",
       "editorCompatibility": "2023.3.0b1",
       "version": "1.0.1",
@@ -543,7 +543,7 @@
     "com.unity.profiling.core@1.0.2": {
       "name": "com.unity.profiling.core",
       "displayName": "Unity Profiling Core API",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.profiling.core@aac7b93912bc",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.profiling.core@aac7b93912bc",
       "fingerprint": "aac7b93912bc5df5fe06b04ff1b758493cdc2346",
       "editorCompatibility": "2020.1.0a1",
       "version": "1.0.2",
@@ -553,7 +553,7 @@
     "com.unity.nuget.mono-cecil@1.11.4": {
       "name": "com.unity.nuget.mono-cecil",
       "displayName": "Mono Cecil",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.nuget.mono-cecil@d6f9955a5d5f",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.nuget.mono-cecil@d6f9955a5d5f",
       "fingerprint": "d6f9955a5d5f84d45442ff1ad0fb694cc6e2fd62",
       "editorCompatibility": "2018.4.0a1",
       "version": "1.11.4",
@@ -563,7 +563,7 @@
     "com.unity.test-framework.performance@3.0.3": {
       "name": "com.unity.test-framework.performance",
       "displayName": "Performance testing API",
-      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/Library/PackageCache/com.unity.test-framework.performance@fb0dc592af8b",
+      "resolvedPath": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/PackageCache/com.unity.test-framework.performance@fb0dc592af8b",
       "fingerprint": "fb0dc592af8b524f1a06c50d7caf95552f1bcd2f",
       "editorCompatibility": "2020.3.0a1",
       "version": "3.0.3",

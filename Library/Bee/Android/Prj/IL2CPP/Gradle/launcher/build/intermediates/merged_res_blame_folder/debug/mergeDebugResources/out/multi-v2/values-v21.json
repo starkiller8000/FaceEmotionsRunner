@@ -4,6 +4,25 @@
             "outputFile": "com.UnityTechnologies.Mobile3DTemplate.launcher-mergeDebugResources-19:/values-v21/values-v21.xml",
             "map": [
                 {
+                    "source": "/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/packaged_res/debug/packageDebugResources/values-v21/values-v21.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "3",
+                        "endColumns": "10",
+                        "endOffsets": "156"
+                    },
+                    "to": {
+                        "startLines": "226",
+                        "startColumns": "4",
+                        "startOffsets": "16503",
+                        "endLines": "227",
+                        "endColumns": "10",
+                        "endOffsets": "16604"
+                    }
+                },
+                {
                     "source": "/Users/dungnt/.gradle/caches/transforms-3/84aca059a4004f02173e8cda25f28e03/transformed/appcompat-1.6.1/res/values-v21/values-v21.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9,10,11,12,13,14,15,17,19,20,21,22,24,26,27,28,29,30,32,34,36,38,40,42,43,48,50,52,53,54,56,58,59,60,61,62,63,106,109,152,155,158,160,162,164,167,171,174,175,176,179,180,181,182,183,184,187,188,190,192,194,196,200,202,203,204,205,207,211,213,215,216,217,218,219,220,222,223,224,234,235,236,248",
@@ -39,25 +58,6 @@
                         "endLines": "2,3,4,5,266,267,268,269,272,277",
                         "endColumns": "117,63,66,63,115,125,125,127,12,12",
                         "endOffsets": "168,232,299,363,18872,18998,19124,19252,19424,19776"
-                    }
-                },
-                {
-                    "source": "/Users/dungnt/Downloads/Emotion_Runner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/packaged_res/debug/packageDebugResources/values-v21/values-v21.xml",
-                    "from": {
-                        "startLines": "2",
-                        "startColumns": "4",
-                        "startOffsets": "55",
-                        "endLines": "3",
-                        "endColumns": "10",
-                        "endOffsets": "156"
-                    },
-                    "to": {
-                        "startLines": "226",
-                        "startColumns": "4",
-                        "startOffsets": "16503",
-                        "endLines": "227",
-                        "endColumns": "10",
-                        "endOffsets": "16604"
                     }
                 }
             ]

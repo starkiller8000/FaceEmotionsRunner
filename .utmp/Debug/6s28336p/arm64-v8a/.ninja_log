@@ -1,0 +1,12 @@
+# ninja log v5
+6	204	1739411750989178844	FramePacing/CMakeFiles/swappywrapper.dir/UnitySwappyWrapper.cpp.o	a45f0da6dab9699
+205	301	1739411751081997526	/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/6s28336p/obj/arm64-v8a/libswappywrapper.so	9bd1182c687aebe8
+2	713	1739411751495433176	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	772ed5b329034225
+1	715	1739411751499344991	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	f61e06e919494d8d
+3	749	1739411751532588999	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	83ffccd3b7c1d7a0
+4	778	1739411751561488361	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	bc83e763efeb9ed2
+1	800	1739411751583994211	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	c7ac551aa6a37be6
+5	803	1739411751587395820	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	c4dcab6f4b71bc49
+0	857	1739411751639427530	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	2a122ddb32e331f
+2	865	1739411751648608986	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	bc0d6912c71e05fb
+865	941	1739411751717872864	/Users/dungnt/Downloads/Emotion_Runner/FaceEmotionsRunner/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/Debug/6s28336p/obj/arm64-v8a/libgame.so	a85dc196b1dbf9be
