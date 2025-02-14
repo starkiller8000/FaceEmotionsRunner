@@ -13,3 +13,4 @@ Version 1.01 - Basic runner operations:
   - Needs optimization
   - No in-game sound yet
   - Todo: Victory panel's animation
+  - Todo: Health display
